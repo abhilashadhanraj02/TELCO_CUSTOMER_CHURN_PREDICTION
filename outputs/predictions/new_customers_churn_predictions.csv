@@ -1,0 +1,6 @@
+gender,SeniorCitizen,Partner,Dependents,Tenure,PhoneService,MultipleLines,InternetService,OnlineSecurity,OnlineBackup,DeviceProtection,TechSupport,StreamingTV,StreamingMovies,Contract,PaperlessBilling,PaymentMethod,MonthlyCharges,TotalCharges,Churn_Prediction,Churn_Probability
+1,0,1,1,26,1,1,1,0,0,1,1,1,1,1,1,1,82.0,2083.1,0,0.17
+0,0,0,0,2,1,1,2,0,0,0,0,0,0,0,1,3,74.9,136.05,1,0.73
+0,0,1,0,18,1,0,0,2,2,2,2,2,2,2,0,3,20.1,370.5,0,0.01
+1,0,1,0,49,0,0,1,0,1,0,0,1,1,2,0,1,49.65,2409.9,0,0.21
+1,1,1,0,21,1,0,1,1,1,0,0,0,1,0,1,0,64.95,1339.8,0,0.12

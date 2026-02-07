@@ -1,0 +1,9 @@
+# Python cache
+__pycache__/
+.ipynb_checkpoints/
+
+# Environment files
+.env
+
+# Model files (optional)
+*.pkl
